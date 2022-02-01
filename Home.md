@@ -1,6 +1,6 @@
 Welcome to the Spalod_qgis_plugin wiki!
 
-  * [Downloading the plugin]()
+  * [Downloading the plugin](https://github.com/Cprudhomme/Splalod_qgis_plugin/wiki/Downloading-Spalod-QGIS-plugin)
   ## Plugin structure
   * [SPARQL Window]()
       * [Configure Triple Stores]()
