@@ -17,4 +17,4 @@
   6.Once you click on this icon the plugin's Main window will pop up
     ![Unicorn MainWindow](./unicornImages/sparqlMainWindow.jpg)
 
-Click [here](./UnicornWiki/unicornWikiMain.md) to go back to the main page!
+Click [here](https://github.com/Cprudhomme/Splalod_qgis_plugin/wiki) to go back to the main page!
