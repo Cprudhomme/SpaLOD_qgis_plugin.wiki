@@ -10,12 +10,12 @@ Welcome to the Spalod_qgis_plugin wiki!
       * [Convert TTL CRS]()
 
   *[Interlink Window]()
-     * [Import Mapping]()
-     *[Search Class]()
+   * [Import Mapping]()
+   *[Search Class]()
 
   *[Enrichment Window]()
-     * [Add Row]()
-     * [What To Enrich]()
+    * [Add Row]()
+    * [What To Enrich]()
 
       
 
