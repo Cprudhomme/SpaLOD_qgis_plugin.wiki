@@ -1,20 +1,21 @@
 Welcome to the Spalod_qgis_plugin wiki!
 
- * [Downloading the plugin]()
+  * [Downloading the plugin]()
   ## Plugin structure
-    > [SPARQL Window]()
+  * [SPARQL Window]()
       * [Configure Triple Stores]()
       * [Constraint by BBOX]()
       * [Quick Add Endpoint]()
       * [Load Graph]()
       * [Convert TTL CRS]()
 
-    >[Interlink Window]()
+  *[Interlink Window]()
       * [Import Mapping]()
       *[Search Class]()
 
-    >[Enrichment Window]()
+  *[Enrichment Window]()
       * [Add Row]()
       * [What To Enrich]()
+
       
 
