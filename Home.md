@@ -16,3 +16,5 @@ Welcome to the Spalod_qgis_plugin wiki!
     >[Enrichment Window]()
       * [Add Row]()
       * [What To Enrich]()
+      
+
