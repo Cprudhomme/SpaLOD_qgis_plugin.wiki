@@ -146,4 +146,4 @@ Normally your layer should appear in QGIS:
 ![](./unicornImages/SPARQL/layerQgis.jpg)
 
 
-Click [here](./UnicornWiki/unicornWikiMain.md) to go back to the main page!
+Click [here](https://github.com/Cprudhomme/Splalod_qgis_plugin/wiki) to go back to the main page!
