@@ -6,7 +6,7 @@
 
   2. Find and select the _**"Extensions"**_ submenu and in it select _**"Install/Manage Extensions"**_:
 
-     ![downloadQgisExtenstions](./unicornImages/downloadQgisExtenstions.jpg)
+     ![downloadQgisExtenstions](./unicornImages/Download/downloadQgisExtenstions.jpg)
 
   3. Once the Extension window pops up go to parameters and check _**"Show experimental extensions"**_ this step is necessary otherwise the Unicorn 
    plugin (which is listed as an "experimental extension") will not appear in the search results.
