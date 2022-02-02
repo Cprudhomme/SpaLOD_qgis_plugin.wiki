@@ -2,7 +2,7 @@
 
   1. Open QGIS Desktop:
 
-     ![downloadQgiSMain](.https://github.com/Cprudhomme/SpaLOD_qgis_plugin.wiki.git/Splalod_qgis_plugin.wiki/unicornImages/Download/downloadQgisMain.jpg)
+     ![downloadQgiSMain](./https://github.com/Cprudhomme/SpaLOD_qgis_plugin.wiki.git/unicornImages/Download/downloadQgisMain.jpg)
 
   2. Find and select the _**"Extensions"**_ submenu and in it select _**"Install/Manage Extensions"**_:
 
