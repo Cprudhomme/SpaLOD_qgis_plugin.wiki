@@ -18,8 +18,8 @@ Make sure that you have selected a layer and then just click on the _'**Load Lay
 6. The image below some parts of the _"**Enrichment table**"_ have been surrounded by a colourful box, to highlight them.
 ![enrichmentTable highlight](./unicornImages/Enrichment/enrichmentTablecolour.jpg)
 
- ###### Blue box:
- * The tables different columns:
+###### Blue box:
+* The tables different columns:
       * EnrichmentConcept
       * TripleStore
       * Strategy
@@ -30,12 +30,12 @@ Make sure that you have selected a layer and then just click on the _'**Load Lay
       * Language
 
   ###### Red box
-      * Clickable cell
-        When clicked opens the _"**concept search**"_ dialog, in this dialog you Search a Concept and select the TripleStore where you want your search to be done :
+* Clickable cell
+ * When clicked opens the _"**concept search**"_ dialog, in this dialog you Search a Concept and select the TripleStore where you want your search to be done :
         ![Concept search](./unicornImages/Enrichment/EnrichmentConceptSearch.jpg)
 
   ###### Green box
-      * Clickable _"list"_ cells
+ * Clickable _"list"_ cells
 
 
 7. Next you need to click on the _"**What to enrich?**"_ button, this will open up another dialog:
