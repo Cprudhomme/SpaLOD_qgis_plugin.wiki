@@ -39,10 +39,10 @@ Make sure that you have selected a layer and then just click on the _'**Load Lay
 
 
 7. Next you need to click on the _"**What to enrich?**"_ button, this will open up another dialog:
-   ![What to enrich dlg](./unicornImages/Enrichment/WhatToEnrich.jpg)
+   ![What to enrich dlg](./unicornImages/Enrichment/whatToEnrich.jpg)
    then click on _"**Search Concept**"_ the _"**concept search**"_ dialog will pop up.
 
-  ![Conceptsearch](./unicornImages/Enrichment/whatToEnrich.jpg)
+  ![Conceptsearch](./unicornImages/Enrichment/enrichmentConceptSearch.jpg)
 
 
 8. Click on Search Concept when you are in the "search concept" dialog in this example: __"**school**"__, you also have to select your Triple Store, in our example, we are using Wikidata. Then select your concept in the _**"Search Results"**_ table :
