@@ -76,4 +76,4 @@ And you should be able to find the same results as in your _***" Enrichment Wind
 
 ![Results](./unicornImages/Enrichment/attributeTableResults.jpg)
 
-Click [here](./UnicornWiki/unicornWikiMain.md) to go back to the main page!
+Click [here](https://github.com/Cprudhomme/Splalod_qgis_plugin/wiki) to go back to the main page!
