@@ -2,7 +2,7 @@
 
   1. Open QGIS Desktop:
 
-     ![QgisMainPage](./unicornImages/Enrichment/unicornMenu.jpg)
+     ![QgisMainPage](./unicornImages/Download/downloadQgisMain.jpg)
 
   2. Find and select the _**"Extensions"**_ submenu and in it select _**"Install/Manage Extensions"**_:
 
