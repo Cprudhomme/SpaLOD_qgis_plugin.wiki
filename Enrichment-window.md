@@ -56,7 +56,7 @@ In this example we chose concept _"***school (Q3914)*"_, once you have selected 
 Click on "Apply" to confirm your choice.
 
 This should have added a new row at the bottom of the enrich table with your property in it:
- ![Newrow](./unicornImages/Enrichment/whatToEnrichResults.jpg)
+ ![Newrow](./unicornImages/Enrichment/whatToEnrichResuts.jpg)
 
 9. Now you can change the properties by clicking on the _**"List Cells"**_
   ![Propertychange](./unicornImages/Enrichment/enrichPropertyChange.jpg)
