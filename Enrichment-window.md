@@ -51,7 +51,7 @@ Make sure that you have selected a layer and then just click on the _'**Load Lay
 
 In this example we chose concept _"***school (Q3914)*"_, once you have selected your concept click on _"**Apply**"_. This action will bring you back to the _"**What To Enrich**"_ dialog, once there make sure that you have the right _"**ID Concept**"_ and that you have the correct triple store. Click on _**Search Properties for Enrichment**_ and then select your property in the "Search Results" Table.
 
-![WTEsearchresults](./unicornImages/Enrichment/whatToEnrichSearchResults.jpg)
+![WTEsearchresults](./unicornImages/Enrichment/WhatToEnrichSearchResults.jpg)
 
 Click on "Apply" to confirm your choice.
 
