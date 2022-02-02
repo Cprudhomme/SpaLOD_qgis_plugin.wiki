@@ -16,7 +16,7 @@ Make sure that you have selected a layer and then just click on the _'**Load Lay
 ![Enrichment table](./unicornImages/Enrichment/enrichmentTable.jpg)
 
 6. The image below some parts of the _"**Enrichment table**"_ have been surrounded by a colourful box, to highlight them.
-![enrichmentTablehighlight](./unicornImages/Enrichment/enrichmentTablecolour.jpg)
+![enrichmentTablehighlight](./unicornImages/Enrichment/enrichmentTableColour.jpg)
 
 ###### Blue box:
 * The tables different columns:
