@@ -32,7 +32,7 @@ Make sure that you have selected a layer and then just click on the _'**Load Lay
   ###### Red box
 * Clickable cell
  * When clicked opens the _"**concept search**"_ dialog, in this dialog you Search a Concept and select the TripleStore where you want your search to be done :
-        ![Conceptsearch](./unicornImages/Enrichment/EnrichmentConceptSearch.jpg)
+        ![Conceptsearch](./unicornImages/Enrichment/enrichmentConceptSearch.jpg)
 
   ###### Green box
  * Clickable _"list"_ cells
@@ -42,21 +42,21 @@ Make sure that you have selected a layer and then just click on the _'**Load Lay
    ![What to enrich dlg](./unicornImages/Enrichment/WhatToEnrich.jpg)
    then click on _"**Search Concept**"_ the _"**concept search**"_ dialog will pop up.
 
-  ![Conceptsearch](./unicornImages/Enrichment/EnrichmentConceptSearch.jpg)
+  ![Conceptsearch](./unicornImages/Enrichment/enrichmentConceptSearch.jpg)
 
 
 8. Click on Search Concept when you are in the "search concept" dialog in this example: __"**school**"__, you also have to select your Triple Store, in our example, we are using Wikidata. Then select your concept in the _**"Search Results"**_ table :
 
-  ![Conceptsearch](./unicornImages/Enrichment/EnrichConceptSearchschool.jpg)
+  ![Conceptsearch](./unicornImages/Enrichment/enrichConceptSearchschool.jpg)
 
 In this example we chose concept _"***school (Q3914)*"_, once you have selected your concept click on _"**Apply**"_. This action will bring you back to the _"**What To Enrich**"_ dialog, once there make sure that you have the right _"**ID Concept**"_ and that you have the correct triple store. Click on _**Search Properties for Enrichment**_ and then select your property in the "Search Results" Table.
 
-![WTEsearchresults](./unicornImages/Enrichment/WhatToEnrichSearchResults.jpg)
+![WTEsearchresults](./unicornImages/Enrichment/whatToEnrichSearchResults.jpg)
 
 Click on "Apply" to confirm your choice.
 
 This should have added a new row at the bottom of the enrich table with your property in it:
- ![Newrow](./unicornImages/Enrichment/WhatToEnrichResults.jpg)
+ ![Newrow](./unicornImages/Enrichment/whatToEnrichResults.jpg)
 
 9. Now you can change the properties by clicking on the _**"List Cells"**_
   ![Propertychange](./unicornImages/Enrichment/enrichPropertyChange.jpg)
