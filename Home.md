@@ -13,7 +13,7 @@ Welcome to the Spalod_qgis_plugin wiki!
    * [Import Mapping]()
    * [Search Class]()
 
- * [Enrichment Window]()
+ * [Enrichment Window](https://github.com/Cprudhomme/Splalod_qgis_plugin/wiki/Enrichment-window)
     * [Add Row]()
     * [What To Enrich]()
 
