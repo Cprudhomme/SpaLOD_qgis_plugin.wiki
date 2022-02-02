@@ -9,7 +9,7 @@ Welcome to the Spalod_qgis_plugin wiki!
       * [Load Graph]()
       * [Convert TTL CRS]()
 
- * [Interlink Window]()
+ * [Interlink Window](https://github.com/Cprudhomme/Splalod_qgis_plugin/wiki/Interlink)
    * [Import Mapping]()
    * [Search Class]()
 
