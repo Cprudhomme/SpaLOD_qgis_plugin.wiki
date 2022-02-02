@@ -1,7 +1,7 @@
 ## Downloading Spalod QGIS plugin:
 
   1. Open QGIS Desktop:
-    ![QgisMainPage](.unicornImages/unicornImages/Download/downloadQgiSMain.jpg)
+    ![QgisMainPage](./unicornImages/Download/downloadQgiSMain.jpg)
 
   2.Find and select the _**"Extensions"**_ submenu and in it select _**"Install/Manage Extensions"**_:
     ![Extension](./unicornImages/downloadQgisExtenstions.jpg)
