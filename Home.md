@@ -11,7 +11,7 @@ Welcome to the Spalod_qgis_plugin wiki!
 
  *[Interlink Window]()
    * [Import Mapping]()
-   *[Search Class]()
+    *[Search Class]()
 
  *[Enrichment Window]()
     * [Add Row]()
