@@ -2,27 +2,27 @@
 
   1. Open QGIS Desktop:
 
-    ![](./unicornImages/Download/downloadQgiSMain.jpg)
+     ![downloadQgiSMain](./unicornImages/Download/downloadQgiSMain.jpg)
 
   2. Find and select the _**"Extensions"**_ submenu and in it select _**"Install/Manage Extensions"**_:
 
-    ![](./unicornImages/downloadQgisExtenstions.jpg)
+     ![downloadQgisExtenstions](./unicornImages/downloadQgisExtenstions.jpg)
 
   3. Once the Extension window pops up go to parameters and check _**"Show experimental extensions"**_ this step is necessary otherwise the Unicorn 
    plugin (which is listed as an "experimental extension") will not appear in the search results.
 
-    ![](./unicornImages/extensionParametersQgis.jpg)
+     ![extensionParametersQgis](./unicornImages/extensionParametersQgis.jpg)
 
   4. Then go to _**"All"**_ and search _**"Spalod  QGIS Plugin"**_ and then click on _**"Install experimental extension"**_:
 
-    ![](./unicornImages/unicronSearchQgisExtensions.jpg)
+     ![unicronSearchQgisExtensions](./unicornImages/unicronSearchQgisExtensions.jpg)
 
   5. Once the extension has been installed it should appear as an icon on the GQIS toolbar :
 
-  ![](./unicornImages/menuBarPluginIcons.jpg)
+   ![menuBarPluginIcons](./unicornImages/menuBarPluginIcons.jpg)
 
   6. Once you click on this icon the plugin's Main window will pop up
 
-    ![](./unicornImages/sparqlMainWindow.jpg)
+     ![sparqlMainWindow](./unicornImages/sparqlMainWindow.jpg)
 
 Click [here](https://github.com/Cprudhomme/Splalod_qgis_plugin/wiki) to go back to the main page!
