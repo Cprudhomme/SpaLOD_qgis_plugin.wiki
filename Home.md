@@ -9,11 +9,11 @@ Welcome to the Spalod_qgis_plugin wiki!
       * [Load Graph]()
       * [Convert TTL CRS]()
 
- *[Interlink Window]()
+ * [Interlink Window]()
    * [Import Mapping]()
-    *[Search Class]()
+   *[Search Class]()
 
- *[Enrichment Window]()
+ * [Enrichment Window]()
     * [Add Row]()
     * [What To Enrich]()
 
